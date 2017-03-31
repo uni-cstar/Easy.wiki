@@ -16,5 +16,19 @@ Skin提供了两种属性工厂：`PrefixSkinAttrFactory`前缀属性工厂 和 
 ```
 ## NamespaceSkinAttrFactory
    NamespaceSkinAttrFactory会处理在布局文件中增加了`http://schemas.android.com/android/skin`命名空间，并且添加了`skin:enable="true"`的控件，而没有设置的将被忽略，这样做的好处就是效率更高，只会解析添加了属性的控件，缺点就是需要单独设置属性，这样在对已具规模的工程实现换肤时会产生比较繁琐的工作。
+使用举例：login.xml
+```
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout 
+    ...
+    xmlns:skin="http://schemas.android.com/android/skin"
+    ...>
+    <TextView
+      ...
+      skin:enable="true"
+      ...
+    />
+</FrameLayout>
+```
 
 Skin默认使用`NamespaceSkinAttrFactory`，但你可以调用`SkinManager.setSkinAttrFactory(SkinAttrFactory)`方法更改属性解析工厂。
