@@ -5,4 +5,5 @@
     * 调用`SkinManager.getInstance().changeSkin(String suffix)`进行皮肤切换，前提是程序的皮肤是通过属性名字的后缀做区别。
     * 调用`SkinManager.getInstance().loadSkin(String Path, SkinLoadListener listener)`进行皮肤切换。
     第一个参数为皮肤文件所在路径，第二个可以进行回调监听。
+    * 调用`SkinManager.getInstance().restoreDefaultSkin()`移除已经加载的皮肤样式。
 更多请见Skin的其它文章。
