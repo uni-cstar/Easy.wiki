@@ -7,4 +7,4 @@
     第一个参数为皮肤文件所在路径，第二个可以进行回调监听。
     * 调用`SkinManager.getInstance().restoreDefaultSkin()`移除已经加载的皮肤样式。
 
-更多请见Skin的属性工厂和扩展属性等介绍。
+更多请见详细介绍。
